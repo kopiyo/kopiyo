@@ -104,19 +104,14 @@ I hold an MSc in Applied Statistics and am completing an MS in Data Science and 
 
 ---
 
-## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=default)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=default)
-
----
 
 ## 📫 Reach Me
 
 - 🌐 **MindGuard AI:** [mindguardai.me](https://mindguardai.me)
-- 💼 **LinkedIn:** [Diana Opiyo](https://www.linkedin.com/in/YOUR_LINKEDIN)
+- 💼 **LinkedIn:** [Diana Opiyo](https://www.linkedin.com/in/diana-opiyo-680b98309/)
 - 🤗 **Hugging Face:** [kopiyodiana](https://huggingface.co/kopiyodiana)
-- 📊 **Kaggle:** [YOUR_KAGGLE](https://www.kaggle.com/YOUR_KAGGLE)
+- 📊 **Kaggle:** [KAGGLE](https://www.kaggle.com/dianakopiyo)
 - 🎓 **ORCID:** [0009-0006-3228-1806](https://orcid.org/0009-0006-3228-1806)
 - 📧 **Email:** kopiyodiana@gmail.com
 
