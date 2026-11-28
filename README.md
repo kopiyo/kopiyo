@@ -1,6 +1,6 @@
 # Hi there, I'm Diana Opiyo 👋
 
-Welcome to my GitHub profile. I am a **statistician and machine learning researcher** working at the point where statistics, deep learning and public health meet. My research is in natural language processing, deep learning and causal inference applied to health data, and I build the systems that put those models in front of the people who use them.
+Welcome to my GitHub profile. I am a **data scientist, statistician and machine learning researcher** working at the point where statistics, deep learning and public health meet. My research is in natural language processing, deep learning and causal inference applied to health data, and I build the systems that put those models in front of the people who use them.
 
 I hold an MSc in Applied Statistics and am completing an MS in Data Science and Analytics at Grand Valley State University, where I work as a Graduate Research Assistant. I have taught statistics and mathematics at university level for over six years. I am the founder of **MindGuard AI**, a consent-first platform that detects early signs of mental health distress and connects people to a counsellor.
 
